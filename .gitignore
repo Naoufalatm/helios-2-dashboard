@@ -1,0 +1,52 @@
+# Dependencies
+frontend/node_modules/
+
+# Build outputs
+frontend/.next/
+frontend/out/
+backend/helios_data_hub_api.egg-info/
+*.egg-info/
+
+# Python caches
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment and credentials
+.env
+*.env
+backend/.env
+frontend/.env.local
+frontend/.env*.local
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Runtime state, artifacts, and generated data
+.artifacts/
+backend/.artifacts/
+backend/data/job_state.json
+data/job_state.json
+backend/tmp_review/
+backend/tmp_review_after/
+tmp/
+outputs/
+
+# Standalone script generated outputs
+standalone_scripts/seviri_tools/exports/
+standalone_scripts/seviri_tools/seviri-masks/
+standalone_scripts/seviri_tools/*.zip
+standalone_scripts/seviri_tools/**/*.zip
+
+# Large satellite/science payloads generated during local runs
+*.nat
+*.grb
+*.grib
+*.nc
+*.h5
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,50 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "HeliosNormalizedProduct",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "data_family",
+    "product_type",
+    "source_collection",
+    "sensing_time",
+    "publication_time",
+    "bbox",
+    "germany_supported",
+    "file_format",
+    "payload_access_status",
+    "preview_url",
+    "interpretation_summary",
+    "model_role",
+    "keep_status"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "title": { "type": "string" },
+    "data_family": { "type": "string" },
+    "product_type": { "type": "string" },
+    "source_collection": { "type": "string" },
+    "sensing_time": { "type": "string", "format": "date-time" },
+    "publication_time": { "type": "string", "format": "date-time" },
+    "bbox": {
+      "type": "array",
+      "items": { "type": "number" },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "germany_supported": { "type": "boolean" },
+    "germany_coverage_note": { "type": "string" },
+    "file_format": { "type": "string" },
+    "payload_access_status": { "type": "string" },
+    "preview_url": { "type": "string" },
+    "download_job_endpoint": { "type": "string" },
+    "interpretation_summary": { "type": "string" },
+    "model_role": { "type": "string" },
+    "keep_status": { "type": "string" },
+    "resolution": { "type": "string" },
+    "time_coverage": { "type": "string" },
+    "spatial_coverage": { "type": "string" },
+    "licensing_note": { "type": "string" }
+  }
+}
